@@ -3625,5 +3625,33 @@
     "etymology": ["N'Ko", ["ߡߌ߬ߛߌ", "misi"], "cow"],
     "type": "noun",
     "date": "17-08-2026"
+  },
+  {
+    "word": "mejouzh",
+    "definition": "inactive, slow (as in business)",
+    "etymology": ["Mandarin Chinese", ["沒有人", "méiyǒu rén"], "nobody"],
+    "type": "modifier",
+    "date": "24-08-2026"
+  },
+  {
+    "word": "coul",
+    "definition": "wheel, tire",
+    "etymology": ["Icelandic", "hjól", "wheel"],
+    "type": "noun",
+    "date": "27-08-2026"
+  },
+  {
+    "word": "ujuur",
+    "definition": "monster, beast",
+    "etymology": ["Swedish", "odjur", "monster"],
+    "type": "noun",
+    "date": "27-08-2026"
+  },
+  {
+    "word": "povaxare",
+    "definition": "to respect",
+    "etymology": ["Ukrainian", ["повага", "povaga"], "respect"],
+    "type": "verb",
+    "date": "09-09-2026"
   }
 ]

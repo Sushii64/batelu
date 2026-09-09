@@ -237,4 +237,5 @@ export const languagesToCountries = {
   Nahuatl: ["mx"],
   Gamilaraay: ["au"],
   "N'Ko": ["gn", "gw", "ml", "ci", "bf"],
+  Icelandic: ["is"],
 };
