@@ -3653,5 +3653,22 @@
     "etymology": ["Ukrainian", ["повага", "povaga"], "respect"],
     "type": "verb",
     "date": "09-09-2026"
+  },
+  {
+    "word": "ibud",
+    "definition": "apartment",
+    "etymology": ["Icelandic", "íbúð", "apartment"],
+    "type": "noun",
+    "date": "10-09-2026"
+  },
+  {
+    "word": "baxlere",
+    "definition": "to translate",
+    "etymology": [
+      ["Batelu", "baxen"],
+      ["Batelu", "pablere"]
+    ],
+    "type": "verb",
+    "date": "10-09-2026"
   }
 ]
