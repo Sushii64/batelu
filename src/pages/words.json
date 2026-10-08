@@ -3670,5 +3670,19 @@
     ],
     "type": "verb",
     "date": "10-09-2026"
+  },
+  {
+    "word": "xoxore",
+    "definition": "to snore",
+    "etymology": ["Vietnamese", "khò khò", "zzz"],
+    "type": "verb",
+    "date": "26-09-2026"
+  },
+  {
+    "word": "i",
+    "definition": "uh, uhm, er",
+    "etymology": false,
+    "type": "particle",
+    "date": "05-10-2026"
   }
 ]
