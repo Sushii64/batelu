@@ -238,4 +238,5 @@ export const languagesToCountries = {
   Gamilaraay: ["au"],
   "N'Ko": ["gn", "gw", "ml", "ci", "bf"],
   Icelandic: ["is"],
+  Slovak: ["sk", "rs"],
 };

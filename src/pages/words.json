@@ -3684,5 +3684,82 @@
     "etymology": false,
     "type": "particle",
     "date": "05-10-2026"
+  },
+  {
+    "word": "kasafare",
+    "definition": "to reveal",
+    "etymology": ["Arabic", ["كشف", "kašafa"], "to reveal"],
+    "type": "verb",
+    "date": "02-11-2026"
+  },
+  {
+    "word": "vedez",
+    "definition": "scientist",
+    "etymology": ["Slovak", "vedec", "scientist"],
+    "type": "noun",
+    "date": "03-11-2026"
+  },
+  {
+    "word": "dokere",
+    "definition": "to teach",
+    "etymology": ["Latin", "docere", "to teach"],
+    "type": "verb",
+    "date": "04-11-2026"
+  },
+  {
+    "word": "noma",
+    "definition": "punctuation mark",
+    "etymology": ["Japanese", ["ノマ", "noma"], "iteration marker (々)"],
+    "type": "noun",
+    "date": "07-11-2026"
+  },
+  {
+    "word": "y",
+    "definition": "dot",
+    "etymology": false,
+    "type": "noun",
+    "date": "11-11-2026"
+  },
+  {
+    "word": "tapu",
+    "definition": "island, isle",
+    "etymology": ["Hindi", ["टापू", "ṭāpū"], "island"],
+    "type": "noun",
+    "date": "13-11-2026"
+  },
+  {
+    "word": "cermo",
+    "definition": "desert, wild",
+    "etymology": ["Spanish", "yermo", "wasteland"],
+    "type": "modifier",
+    "date": "15-11-2026"
+  },
+  {
+    "word": "zhuka",
+    "definition": "choir",
+    "etymology": ["Arabic", ["جوقة", "jawqa"], "choir"],
+    "type": "noun",
+    "date": "18-11-2026"
+  },
+  {
+    "word": "pano",
+    "definition": "finger",
+    "etymology": ["Lojban", "pano", "ten"],
+    "type": "noun",
+    "date": "21-11-2026"
+  },
+  {
+    "word": "tiyntaj",
+    "definition": "brilliant, intelligent",
+    "etymology": ["Vietnamese", "thiên tài", "genius"],
+    "type": "modifier",
+    "date": "26-11-2026"
+  },
+  {
+    "word": "ghalat",
+    "definition": "mistaken, a blunder",
+    "etymology": ["Persian", ["غلط", "ġalat"], "wrong"],
+    "type": "modifier",
+    "date": "26-11-2026"
   }
 ]

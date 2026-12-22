@@ -22,6 +22,7 @@
     "Old Church Slavonic",
     "Ottoman Turkish",
     "VötGil",
+    "Lojban"
   ]);
   const missingLanguages = new Set();
   const countryAmounts = new Map();
